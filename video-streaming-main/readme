@@ -1,0 +1,94 @@
+Video Course Player (HLS Streaming)
+A full-stack video streaming platform designed for high-performance course delivery using HTTP Live Streaming (HLS). This application allows for automatic video conversion and smooth, adaptive playback.
+
+ Features
+HLS Conversion: Automatically converts uploaded MP4/MKV files into .m3u8 playlists and .ts segments using FFmpeg.
+
+Seamless Streaming: Chunks video data to ensure smooth playback even on slower network connections.
+
+Modern UI: A fully responsive, centered video player interface.
+
+Unique ID Management: Every upload is isolated into its own directory using UUIDs to prevent naming conflicts.
+
+Tech Stack
+Frontend
+React (Vite): Fast, component-based user interface.
+
+Video.js: Professional web video player for HLS playback.
+
+Axios: Handling API communication for file uploads.
+
+CSS Flexbox: Ensures the player is perfectly centered and responsive.
+
+Backend
+Node.js & Express: Scalable server-side API.
+
+Multer: Middleware for handling multipart/form-data (video uploads).
+
+FFmpeg: The core engine for video processing and HLS segmentation.
+
+UUID: Generates unique identifiers for course organization.
+
+Installation & Setup
+Prerequisites
+Node.js installed on your machine.
+
+FFmpeg installed and added to your system's PATH.
+
+Here is a concise, professional README.md file based on your project details. You can copy and paste this directly into a file named README.md in your project's root folder.
+
+Video Course Player (HLS Streaming)
+A full-stack video streaming platform designed for high-performance course delivery using HTTP Live Streaming (HLS). This application allows for automatic video conversion and smooth, adaptive playback.
+
+🚀 Features
+HLS Conversion: Automatically converts uploaded MP4/MKV files into .m3u8 playlists and .ts segments using FFmpeg.
+
+Seamless Streaming: Chunks video data to ensure smooth playback even on slower network connections.
+
+Modern UI: A fully responsive, centered video player interface.
+
+Unique ID Management: Every upload is isolated into its own directory using UUIDs to prevent naming conflicts.
+
+🛠️ Tech Stack
+Frontend
+React (Vite): Fast, component-based user interface.
+
+Video.js: Professional web video player for HLS playback.
+
+Axios: Handling API communication for file uploads.
+
+CSS Flexbox: Ensures the player is perfectly centered and responsive.
+
+Backend
+Node.js & Express: Scalable server-side API.
+
+Multer: Middleware for handling multipart/form-data (video uploads).
+
+FFmpeg: The core engine for video processing and HLS segmentation.
+
+UUID: Generates unique identifiers for course organization.
+
+📦 Installation & Setup
+Prerequisites
+Node.js installed on your machine.
+
+FFmpeg installed and added to your system's PATH.
+
+1. Backend Setup
+# Navigate to backend folder
+npm install
+node index.js
+
+2. Frontend Setup
+# Navigate to frontend folder
+npm install
+npm run dev
+
+Project Structure
+/uploads/courses: Contains the processed HLS segments and playlists.
+
+index.js: Express server with video conversion logic.
+
+App.jsx: Main React application layout.
+
+VideoPlayer.jsx: Video.js wrapper component.
